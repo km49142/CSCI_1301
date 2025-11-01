@@ -18,7 +18,7 @@ public static void main(String[] args) {
 
      // Declare named constants.
      
-     final double MIN_FAHRENHEIT = -459.67;
+     // TODO: declare the minimum valid Fahrenheit temperature
      
      // Declare the variables. 
  
@@ -28,48 +28,17 @@ public static void main(String[] args) {
      String tempScaleStr="";
  
      // Creating the Scanner object
-     Scanner keyboard =  new Scanner(System.in);
+     // TODO: instantiate a Scanner for user input
  
-     System.out.print("Enter the temperature in Fahrenheit: ");               
-     fahrenheit =  keyboard.nextDouble();  // Set a breakpoint here   
+     // TODO: prompt for and read the Fahrenheit temperature               
  
      // Verify the user's input
-     if (fahrenheit < MIN_FAHRENHEIT) {   // first if-statement: Set a breakpoint here
-         System.out.println("The temperature must be greater than or equal to " + MIN_FAHRENHEIT);
-         System.exit(0);
-     }
+     // TODO: validate the Fahrenheit temperature against the minimum
  
-     System.out.print (
-             "Enter the temperature scales you want to convert to:\n"+ 
-             "1. Kelvin \n"+
-             "2. Rankine \n"+
-             "3. Reaumur \n"+
-             "4. Celsius\n"+
-             "Enter a temperature scale: ");
-     tempScale = keyboard.nextInt();
+     // TODO: prompt for the desired temperature scale
      
-     if (tempScale < 1 || tempScale > 4) {  // Second-if statement: Set a breakpoint here
-         System.out.println("Unknown temperature scale  -" +
-                            "  cannot do calculation. Bye");
-     }
-     else {
-         if (tempScale == 1) { // Set a breakpoint here
-             convertedDegrees = (fahrenheit - MIN_FAHRENHEIT)*5.0/9.0;
-             tempScaleStr="Kelvin"; 
-         } else if (tempScale == 2) { 
-            convertedDegrees = fahrenheit - MIN_FAHRENHEIT;  
-            tempScaleStr="Rankine";
-            
-         } else if (tempScale == 3) { 
-             convertedDegrees = (fahrenheit - 32.0)*4.0/9.0 ; // Set a breakpoint here
-             tempScaleStr="Reaumur";
-                 
-         } else {
-             convertedDegrees = (fahrenheit - 32.0)*5.0/9.0; // Set a breakpoint here
-             tempScaleStr="Celsius";
-         }
+     // TODO: read the scale choice and perform the appropriate conversion
 
-         System.out.println(fahrenheit + " degrees Fahrenheit is " + convertedDegrees + " degrees "+ tempScaleStr + ".");
-     }
+     // TODO: display the converted temperature result
  }
 }

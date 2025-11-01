@@ -30,29 +30,24 @@ public class ParseTheTweet {
     public static void main(String[] args) {
 
         // declares Scanner object
-        Scanner keyboard = new Scanner(System.in);
+        // TODO: create a Scanner to read the tweet input
 
         // prints a statement asking for the tweet to be read
-        System.out.println("Please print the tweet on the following line:");
+        // TODO: prompt the user as required
 
         // reads in the next string
-        String tweet = keyboard.nextLine();
+        // TODO: capture the tweet text from the user
         
         // parses ''tweet'' to a list of strings, delimited by the hashtags
-        String[] parsedTweet = tweet.split("(#typ)|(#det)|(#loc)|(#lat)|(#lng)");
+        // TODO: parse the tweet into its component parts
 
         // creates a new string list to be used below
-        String[] formatTweet = new String[parsedTweet.length];
+        // TODO: prepare any data structures needed for formatted output
 
         // goes through each element of parsedTweet and uses the replace method
-        for (int i = 0; i < parsedTweet.length; i++) 
-            formatTweet[i] = parsedTweet[i].replace(',','-').replace(';',' ');
+        // TODO: normalize the parsed tweet content
 
         // prints the newly formated string elements nicely
-        System.out.println("Type:\t\t" + formatTweet[1].toUpperCase().trim());
-        System.out.println("Detail:\t\t" + formatTweet[2].trim());
-        System.out.println("Location:\t" + formatTweet[3].trim());
-        System.out.println("Latitude:\t" + formatTweet[4].trim());
-        System.out.println("Longitude:\t" + formatTweet[5].trim());
+        // TODO: display the formatted report
     }
 }

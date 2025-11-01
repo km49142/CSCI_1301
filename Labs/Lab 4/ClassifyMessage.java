@@ -29,63 +29,33 @@ import java.util.Scanner;
 public class ClassifyMessage {
 
     // an enumeration of the possible message types
-    public enum MessageCategory {NEED, OFFER, ALERT, INFO, UNKNOWN}
+    public enum MessageCategory {
+        // TODO: define the required message categories
+    }
 
     // constants for the where the latitude and longitude must be within
-    public static final double SOUTH = 39.882343; 
-    public static final double NORTH = 40.231315;
-    public static final double WEST = -105.743511;
-    public static final double EAST = -104.907864;
+    // TODO: declare the latitude and longitude bounds
 
     public static void main(String[] args) {
 
-        Scanner keyboard = new Scanner(System.in);
-        System.out.println("Please enter a formatted message:");
+        // TODO: create a Scanner and prompt for the formatted message
         
         // reads in a message from the user and parses it by whitespace
-        String catString = keyboard.next();
-        double latitude = keyboard.nextDouble();
-        double longitude = keyboard.nextDouble();
-        String payload = keyboard.nextLine();
+        // TODO: read the message components (category, latitude, longitude, payload)
     
         // trims the message if needed
-        payload = payload.trim();
+        // TODO: trim or otherwise normalize the payload text
 
-        MessageCategory category = null;
-        boolean isInRange;
+        // TODO: determine the message category
 
         // checks what the type of message is
-        if (catString.equalsIgnoreCase("fire") || catString.equalsIgnoreCase("smoke")) {
-            category = MessageCategory.ALERT;
-        }
-        else if (catString.equalsIgnoreCase("need")) {
-            category = MessageCategory.NEED;
-        }
-        else if (catString.equalsIgnoreCase("offer")) {
-            category = MessageCategory.OFFER;
-        }
-        else if (catString.equalsIgnoreCase("structure") || catString.equalsIgnoreCase("road") || catString.equalsIgnoreCase("photo") || catString.equalsIgnoreCase("evac")) {
-            category = MessageCategory.INFO;
-        }
-        else {
-            category = MessageCategory.UNKNOWN;
-        }
+        // TODO: implement the category selection logic
  
         // checks if the message is in the desired area
-        if (latitude >= SOUTH && latitude <= NORTH && longitude >= WEST && longitude <= EAST) {
-            isInRange = true;
-        }
-        else {
-            isInRange = false;
-        }
+        // TODO: evaluate whether the coordinates fall within the specified range
 
         // prints the results nicely
-        System.out.println("Category:\t"+category);
-        System.out.println("Raw Cat:\t"+catString);
-        System.out.println("Message:\t"+payload);
-        System.out.println("Latitude:\t"+latitude);
-        System.out.println("Longitude:\t"+longitude);
-        System.out.println("In Range:\t"+isInRange);
+        // TODO: print the classified message information
 
     }
 }

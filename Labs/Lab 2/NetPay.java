@@ -28,40 +28,26 @@ import java.util.Scanner;
 public class NetPay {
 
     // declaring constants to be used
-    public static final double FEDERAL_TAX_PERCENT = 10.00;
-    public static final double STATE_TAX_PERCENT = 4.5;
-    public static final double SS_PERCENT = 6.2;
-    public static final double MEDICARE_PERCENT = 1.45;
-    public static final double PAY_PER_HOUR = 7.25;
+    // TODO: declare the required tax percentage and pay rate constants
 
     public static void main(String[] args){
 
         // initilizes Scanner
-        Scanner keyboard = new Scanner(System.in);
+        // TODO: create a Scanner to read user input
     
         // asks for user input for how many hours they work
-        System.out.print("\nHours per Week:\t\t");
-        double hoursPerWeek = keyboard.nextDouble();
+        // TODO: prompt for and read the weekly hours worked
         
         // computes gross pay
-        double grossPay = hoursPerWeek*PAY_PER_HOUR;
+        // TODO: compute the gross pay using the provided hours and pay rate
 
         // computes the various deductions from gross pay
-        double fedTax = FEDERAL_TAX_PERCENT/100.00*grossPay;
-        double stateTax = STATE_TAX_PERCENT/100.00*grossPay;
-        double ss = SS_PERCENT/100.00*grossPay;
-        double medicare = MEDICARE_PERCENT/100.00*grossPay;
+        // TODO: calculate each deduction amount
 
         // computes the net pay
-        double netPay = grossPay - (fedTax + stateTax + ss + medicare);
+        // TODO: calculate the net pay after deductions
 
         // prints results in a nice way
-        System.out.println("Gross Pay:\t\t" + grossPay);
-        System.out.println("Net Pay:\t\t" + netPay);
-        System.out.println("\nDeductions");
-        System.out.println("Federal:\t\t"+fedTax);
-        System.out.println("State:\t\t\t"+stateTax);
-        System.out.println("Social Security:\t"+ss);
-        System.out.println("Medicare:\t\t"+medicare+"\n");
+        // TODO: output the formatted pay and deduction details
     }
 } 
